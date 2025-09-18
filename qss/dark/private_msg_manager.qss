@@ -1,0 +1,30 @@
+/* 深色主题样式 */
+#home-interface {
+    background-color: #202020;
+}
+
+QScrollArea {
+    border: none;
+    background-color: transparent;
+}
+
+#view {
+    background-color: transparent;
+}
+
+/* 日志文本区域样式 */
+#logText {
+    background-color: #1e1e1e;
+    border: 1px solid #404040;
+    border-radius: 5px;
+    padding: 10px;
+    font-family: 'Courier New';
+    font-size: 14px;
+    color: #ffffff;
+}
+
+#RadioButton {
+    font-family: 'Courier New';
+    font-size: 14px;
+    color: #ffffff;
+}
